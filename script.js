@@ -103,6 +103,9 @@ function update(){
         context.fillStyle='black';
         context.font = "45px sans-serif";
         context.fillText('Game Over', 10,110);
+         context.fillStyle='black';
+        context.font = "15px sans-serif";
+        context.fillText(' this game is developed by jassi', 20,150);
         context.fillStyle='black';
         context.font = "15px sans-serif";
         context.fillText('press Space to restart', 15,125);
